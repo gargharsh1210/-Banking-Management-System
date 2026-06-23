@@ -1,125 +1,124 @@
-# 🏦 Banking Management System (C++)
+# 🏦 Banking Management System
 
-A console-based **Banking Management System** developed using **C++**, **Object-Oriented Programming (OOP)** concepts, and **File Handling**.
-This project helps manage banking operations such as account creation, deposits, withdrawals, balance inquiry, and password-based authentication.
+A console-based Banking Management System developed in C++ that allows users to manage bank accounts, perform transactions, and maintain customer records through a menu-driven interface.
 
-The system stores records using `.dat` files for persistent data storage and provides a menu-driven interface for easy interaction.
+## 📌 Features
 
----
+- 🔐 User Authentication System
+- ➕ Create New Bank Account
+- 📋 Display All Accounts
+- ✏️ Update Existing Account Details
+- ❌ Delete Account
+- 💰 Deposit Money
+- 💸 Withdraw Money
+- 📊 View Transaction History
+- 💾 Persistent Data Storage using File Handling
 
-## Features
+## 🛠️ Technologies Used
 
-*   💰 Create new bank accounts
-*   💳 Deposit funds into accounts
-*    withdrawing funds from accounts
-*   🔍 Check account balance
-*   🔐 Password authentication system
-*   💾 File handling using `.dat` files for persistent storage
-*   🧾 Update and delete account records
-*   📂 Separate modules for accounts, transactions, and authentication
+- C++
+- Object-Oriented Programming (OOP)
+- File Handling
+- Standard Template Library (STL)
+- Windows Console Application
 
----
+## 📂 Project Structure
 
-## Technologies Used
-
-*   **C++**
-*   **Object-Oriented Programming (OOP)**
-*   **File Handling**
-*   **Binary File Storage (.dat files)**
-*   **Console-based UI**
-
----
-
-## Folder Structure
-
-```bash
+```text
 Banking-Management-System/
 │
-├── main.cpp             # Main program entry point
-├── account.cpp          # Account management module
+├── main.cpp
+├── account.cpp
 ├── account.h
-├── transaction.cpp      # Transaction management module
+├── transaction.cpp
 ├── transaction.h
-├── password.cpp         # Authentication system
+├── password.cpp
 ├── password.h
-│
-├── account.dat          # Account records storage
-├── transaction.dat      # Transaction records storage
-├── password.dat         # Login credentials storage
-│
-└── README.md
+├── README.md
+└── compile.bat
 ```
 
----
+## 🚀 How to Run
 
-## How to Compile and Run
-
-### 🔹 Compilation and Running (Windows)
-
-To compile and run the program on Windows, navigate to the `Banking-Management-System` directory in your command prompt and execute the `compile.bat` file:
+### Clone Repository
 
 ```bash
-compile.bat
+git clone https://github.com/gargharsh1210/-Banking-Management-System.git
+cd -Banking-Management-System
 ```
 
-This will create an executable named `banking_system.exe`. You can then run it using:
+### Compile
 
 ```bash
-banking_system.exe
+g++ -std=c++17 main.cpp account.cpp password.cpp transaction.cpp -o bank
 ```
 
-### 🔹 Compilation and Running (Linux/macOS)
-
-For Linux or macOS, use g++:
+### Run
 
 ```bash
-g++ main.cpp account.cpp transaction.cpp password.cpp -o banking_system
-./banking_system
+./bank
 ```
 
+or on Windows:
+
+```powershell
+.\bank.exe
+```
+
+## 🔑 Default Login Credentials
+
+If no password file exists, the application automatically creates one with:
+
+```text
+Username: admin
+Password: admin
+```
+
+## 📸 Functionalities
+
+### Account Management
+- Create new bank accounts
+- Modify account information
+- Delete accounts
+- View account records
+
+### Transactions
+- Deposit funds
+- Withdraw funds
+- Maintain transaction records
+
+### Security
+- Username and password authentication
+- Credential verification before accessing the system
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Object-Oriented Programming in C++
+- File Handling and Data Persistence
+- Modular Programming using Header Files
+- Menu-Driven Application Development
+- Basic Banking System Design
+
+## 🔮 Future Improvements
+
+- Auto-generated Account Numbers
+- Change Password Feature
+- Transaction Timestamps
+- Fund Transfer Between Accounts
+- Interest Calculation Module
+- Database Integration (MySQL/SQLite)
+- Graphical User Interface (GUI)
+
+## 👨‍💻 Author
+
+**Harsh Garg**
+
+B.Tech Student | Delhi Technological University (DTU)
+
+GitHub: https://github.com/gargharsh1210
+
 ---
 
-## Modules Overview
-
-### 💰 Account Management
-
-*   Create accounts
-*   Search accounts by account number
-*   Update account records
-*   Delete accounts
-
-Implemented using binary file handling in `account.dat`.
-
-### 💸 Transaction Management
-
-*   Deposit funds
-*   Withdraw funds
-*   View transaction history
-
-Transaction records are maintained in `transaction.dat`.
-
-### 🔐 Authentication System
-
-*   Username/password verification
-*   Password reset functionality
-*   Credentials stored in `password.dat`
-
-Authentication is handled using file-based credential checking.
-
----
-
-## Future Improvements
-
-*   GUI-based interface using Qt or GTK
-*   Database integration (MySQL/SQLite)
-*   Interest calculation for savings accounts
-*   Loan management
-*   Admin and customer roles
-*   Improved password encryption
-*   Better error handling and validation
-
----
-
-## ⭐ GitHub Tip
-
-If you like this project, consider giving it a **star ⭐** on GitHub to support the work!
+⭐ If you found this project useful, consider giving it a star.
